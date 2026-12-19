@@ -50,5 +50,4 @@ Skrip otomasi berbasis Python dan Playwright untuk membantu mengisi kuesioner ev
 
 3\. Browser Google Chrome akan terbuka dan otomatis mengisi seluruh kuesioner yang masih aktif.
 
-4\.
 
